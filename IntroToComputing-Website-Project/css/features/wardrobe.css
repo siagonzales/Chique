@@ -1,0 +1,144 @@
+/* Search and filter area */
+.toolbar {
+  display: grid;
+  gap: 10px;
+}
+
+/* Row with filters, sort and view buttons */
+.toolrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolrow .select {
+  margin-left: auto;
+}
+
+/* Sort dropdown */
+.select select {
+  min-height: 38px;
+  padding: 0 30px 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  appearance: none;
+  -webkit-appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - 17px) 50%,
+    calc(100% - 12px) 50%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  font-size: 0.9rem;
+}
+
+/* Grid / list switch */
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.seg button {
+  width: 42px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.seg button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+/* Active filter counter */
+.count {
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 0.72rem;
+  display: inline-grid;
+  place-items: center;
+  padding: 0 6px;
+}
+
+/* Grid size slider */
+.density {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.density input {
+  flex: 1;
+  accent-color: var(--accent);
+}
+
+/* Expandable filter panel */
+.filter-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  display: grid;
+  gap: 14px;
+  animation: fade 0.2s var(--ease);
+}
+.fgroup h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 8px;
+  font-weight: 650;
+}
+.filter-panel .btn {
+  justify-self: start;
+}
+
+/* Item grid */
+.item-grid {
+  display: grid;
+  gap: 14px;
+}
+.item-grid.grid {
+  grid-template-columns: repeat(auto-fill, minmax(var(--card-min, 160px), 1fr));
+}
+.item-grid.list {
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+/* List view layout */
+.item-grid.list .card {
+  display: grid;
+  grid-template-columns: 104px 1fr;
+}
+.item-grid.list .media {
+  aspect-ratio: 1 / 1;
+}
+
+/* Compact cards when the grid is small */
+.item-grid[data-size="s"] .card-actions .btn span,
+.item-grid[data-size="s"] .sub {
+  display: none;
+}
+.item-grid[data-size="s"] .meta {
+  padding: 8px;
+}
+.item-grid[data-size="s"] .meta h3 {
+  font-size: 0.82rem;
+}
+.item-grid[data-size="s"] .icon-btn {
+  width: 32px;
+  height: 32px;
+}

@@ -1,0 +1,28 @@
+/* Centered Background Picture */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("../../images/bg/bg.png") center / min(78vw, 520px) auto no-repeat;
+  opacity: 0.1;
+}
+
+/* Tweaks for each theme */
+[data-theme="dark"] body::before {
+  filter: invert(1);
+  opacity: 0.09;
+}
+[data-theme="vintage"] body::before {
+  opacity: 0.12;
+  filter: sepia(0.8);
+}
+[data-theme="spring"] body::before {
+  opacity: 0.09;
+}
+
+/* Slightly see-through surfaces so the background shows */
+.card, .ocard, .panel, .stat, .filter-panel {
+  background-color: color-mix(in srgb, var(--surface) 93%, transparent);
+}

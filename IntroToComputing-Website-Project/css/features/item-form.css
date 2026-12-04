@@ -1,0 +1,38 @@
+/* item form */
+/* Photo preview box */
+.photo-box {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  max-height: 250px;
+  width: 100%;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--surface2);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Shown when there is no photo */
+.photo-empty {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  color: var(--muted);
+}
+
+/* Photo buttons */
+.photo-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.photo-actions label.btn {
+  cursor: pointer;
+}

@@ -1,0 +1,39 @@
+/* search box */
+.search {
+  position: relative;
+  display: block;
+}
+
+/* Magnifier icon inside the box */
+.search .ico {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+
+/* Search input */
+.search input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px 0 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.search input:focus {
+  border-color: var(--accent);
+  outline: 2px solid color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+/* Smaller version (used inside sheets) */
+.search.small input {
+  min-height: 42px;
+  box-shadow: none;
+}
+.search.small {
+  margin-bottom: 12px;
+}

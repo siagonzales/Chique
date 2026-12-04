@@ -1,0 +1,80 @@
+/* Themes */
+/* Dark */
+[data-theme="dark"] {
+  --bg: #141119;
+  --bg2: #1a1621;
+  --surface: #1f1b28;
+  --surface2: #2a2535;
+  --text: #f3eef8;
+  --muted: #b3a9c2;
+  --border: #352f42;
+  --accent: #d4a5e6;
+  --accent-contrast: #1c1424;
+  --accent-soft: #3a2d4a;
+  --chip: #231f2d;
+  --chip-on: #4a3a63;
+  --chip-on-text: #f3e8ff;
+  --danger: #ff8a98;
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  --nav-bg: rgba(31, 27, 40, 0.94);
+  --backdrop: rgba(0, 0, 0, 0.65);
+  --c1: #d4a5e6;
+  --c2: #8fb4ff;
+  --c3: #7fd6bd;
+  --c4: #f0c27a;
+  --c5: #ff9fb6;
+  color-scheme: dark;
+}
+
+/* Spring */
+[data-theme="spring"] {
+  --bg: #f4fbf1;
+  --bg2: #e9f5e4;
+  --surface: #ffffff;
+  --surface2: #eef7ea;
+  --text: #2b3d2f;
+  --muted: #5d7566;
+  --border: #d8ebd2;
+  --accent: #368247;
+  --accent-contrast: #ffffff;
+  --accent-soft: #d9f0d6;
+  --chip: #ffffff;
+  --chip-on: #ffdfe9;
+  --chip-on-text: #8a2a55;
+  --danger: #c03a52;
+  --shadow: 0 6px 24px rgba(60, 120, 70, 0.13);
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --backdrop: rgba(25, 50, 30, 0.42);
+  --c1: #5aa468;
+  --c2: #f08fb0;
+  --c3: #f2c94c;
+  --c4: #7ab6e8;
+  --c5: #b794e6;
+}
+
+/* Vintage */
+[data-theme="vintage"] {
+  --font-body: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  --bg: #f0e6d2;
+  --bg2: #e8dcc2;
+  --surface: #faf4e6;
+  --surface2: #efe3c8;
+  --text: #46342a;
+  --muted: #6f5b46;
+  --border: #d6c4a0;
+  --accent: #8a4b2d;
+  --accent-contrast: #fbf5e6;
+  --accent-soft: #ecd5b4;
+  --chip: #f7efdb;
+  --chip-on: #d9bd8a;
+  --chip-on-text: #3d2a1c;
+  --danger: #a63a2a;
+  --shadow: 0 6px 22px rgba(90, 60, 30, 0.16);
+  --nav-bg: rgba(250, 244, 230, 0.95);
+  --backdrop: rgba(50, 30, 15, 0.5);
+  --c1: #a5593a;
+  --c2: #7d8a56;
+  --c3: #c9a050;
+  --c4: #6c8a9c;
+  --c5: #9a6b8a;
+}

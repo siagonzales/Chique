@@ -1,0 +1,171 @@
+/* Builder */
+.builder-top {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  margin-bottom: 18px;
+}
+.b-preview {
+  width: 100%;
+}
+
+/* Category slots */
+.slots {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* One slot */
+.slot {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 10px 12px 14px;
+  background: var(--surface);
+}
+
+/* Locked slot (kept when shuffling) */
+.slot.locked {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 45%, var(--surface));
+}
+
+/* Slot title row */
+.slot-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.slot-title {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  font-weight: 700;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  text-align: left;
+  flex: 1;
+}
+.slot-title small {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.78rem;
+}
+
+/* Chosen items in a slot */
+.slot-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+/* One chosen item */
+.slot-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 4px 3px 3px;
+  border-radius: 999px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  max-width: 100%;
+  font-size: 0.85rem;
+}
+.slot-chip img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface);
+}
+.slot-chip span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 140px;
+}
+.slot-chip button {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+.slot-chip button:hover {
+  background: var(--border);
+}
+
+/* Add button (+) */
+.slot-add {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px dashed var(--border);
+  background: transparent;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+}
+.slot-add:hover {
+  border-color: var(--accent);
+}
+
+/* Item picker grid */
+.pick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 10px;
+}
+
+/* One item in the picker */
+.pick {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  padding: 0 0 8px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface);
+  text-align: center;
+  font-size: 0.78rem;
+}
+.pick img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--surface2);
+}
+.pick span {
+  padding: 0 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Check mark on selected items */
+.pick .tick {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  display: none;
+  place-items: center;
+}
+
+/* Selected item */
+.pick[aria-pressed="true"] {
+  border-color: var(--accent);
+}
+.pick[aria-pressed="true"] .tick {
+  display: grid;
+}

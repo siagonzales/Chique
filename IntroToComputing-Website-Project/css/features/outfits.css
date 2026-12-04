@@ -1,0 +1,8 @@
+/* Outfits screen */
+/* Grid of outfit cards */
+.outfit-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  margin-top: 6px;
+}

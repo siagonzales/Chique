@@ -1,0 +1,55 @@
+/* Page layout */
+main {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 16px 0;
+}
+
+/* Only the active screen is shown */
+.view {
+  display: none;
+  animation: fade 0.25s var(--ease);
+}
+.view.active {
+  display: block;
+}
+
+/* page headings */
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 12px;
+}
+.page-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.6rem;
+  letter-spacing: 0.03em;
+}
+.result-count {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 2px 0 10px;
+  min-height: 1.2em;
+}
+
+/* Card-like panel */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+.panel > h2 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+}

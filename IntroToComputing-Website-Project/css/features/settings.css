@@ -1,0 +1,107 @@
+/* Settings screen */
+/* Theme picker */
+.theme-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .theme-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* One theme option */
+.theme-card {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: var(--surface);
+}
+.theme-card small {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.theme-card[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 40%, var(--surface));
+}
+
+/* Color preview dots */
+.theme-dots {
+  display: flex;
+  margin-bottom: 8px;
+}
+.theme-dots i {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--border);
+  margin-right: -8px;
+}
+
+/* Check mark on the chosen theme */
+.theme-check {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  display: none;
+  place-items: center;
+}
+.theme-card[aria-pressed="true"] .theme-check {
+  display: grid;
+}
+
+/* Storage usage */
+.storage {
+  margin-bottom: 14px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+}
+
+/* Usage bar */
+.meter {
+  height: 10px;
+  border-radius: 6px;
+  background: var(--surface2);
+  overflow: hidden;
+}
+.meter i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #fff));
+  border-radius: 6px;
+  min-width: 6px;
+}
+
+/* Export and import buttons */
+.data-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+/* Link to the About page */
+.linkrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  color: var(--text);
+}
+.linkrow span {
+  display: grid;
+}

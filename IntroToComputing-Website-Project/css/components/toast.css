@@ -1,0 +1,59 @@
+/* toasts */
+/* Toast container */
+.toast-host {
+  position: fixed;
+  z-index: 300;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--nav-h) + var(--safe-b) + 84px);
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  pointer-events: none;
+  padding: 0 16px;
+}
+
+/* One toast message */
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 460px;
+  padding: 11px 16px;
+  border-radius: 14px;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  font-size: 0.92rem;
+  animation: pop 0.25s var(--ease);
+}
+
+/* Undo button inside a toast */
+.toast button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  padding: 0;
+}
+
+/* Toast pop-in animation */
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Position on wide screens */
+@media (min-width: 900px) {
+  .toast-host {
+    bottom: 100px;
+  }
+}

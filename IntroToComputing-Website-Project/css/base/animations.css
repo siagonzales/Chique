@@ -1,0 +1,13 @@
+/* keyframes */
+
+/* Fade and slide up (used when screens and cards appear) */
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
